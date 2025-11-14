@@ -1,0 +1,23 @@
+[
+    {
+        "model": "users.role",
+        "pk": 1,
+        "fields": {
+            "name": "customer"
+        }
+    },
+    {
+        "model": "users.role",
+        "pk": 2,
+        "fields": {
+            "name": "admin"
+        }
+    },
+    {
+        "model": "users.role",
+        "pk": 3,
+        "fields": {
+            "name": "vendor"
+        }
+    }
+]

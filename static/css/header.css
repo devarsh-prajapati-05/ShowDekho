@@ -1,0 +1,399 @@
+.html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", "Helvet1ica Neue", Arial, sans-serif;
+    background-color: antiquewhite;
+    color: rgb(67, 73, 77);
+}
+
+.section {
+    margin: 0 auto;
+    max-width: 90rem;
+    padding: 0 1rem;
+}
+
+
+
+
+.logo-heading {
+    font-size: 2.5rem;
+    color: rgb(67, 73, 77);
+    font-weight: 800;
+    font-family: "Lato", sans-serif;
+}
+
+.logo-heading--front {
+    color: #F72B2A;
+    margin-right: -0.3rem;
+}
+
+.logo {
+    height: 2.6rem;
+    width: 3.6rem;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    padding: 0.6rem;
+    gap: .7rem;
+}
+
+.section-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 5rem;
+}
+
+.nav {
+    background-color: white;
+    border-radius: 0 0 1rem 1rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgb(67, 73, 77);
+    display: inline-block;
+    font-size: 1.4rem;
+    font-weight: 700;
+    transition: all 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f16868;
+}
+
+.nav-links .signup--btn {
+    color: #f16868;
+    font-weight: 500;
+    border: 2px solid #F72B2A;
+    border-radius: 5px;
+    padding: 0.3rem 1rem;
+    background-color: white;
+    transition: all 0.3s;
+}
+
+.nav-links .signup--btn:hover {
+    background-color: #f16868;
+    color: white;
+}
+
+
+.nav-links .login--btn {
+    color: white;
+    font-weight: 500;
+    border-radius: 5px;
+    padding: 0.3rem 1rem;
+    background-color: #f16868;
+    border: 2px solid #F72B2A;
+    transition: all 0.3s;
+}
+
+.nav-links .login--btn:hover {
+    background-color: white;
+    color: #f16868;
+    border: 2px solid transparent;
+}
+
+/**********************************
+************Login section**********
+***********************************/
+
+.login--section {
+    margin: 0 auto;
+    max-width: 30rem;
+    background-color: rgb(255, 246, 233);
+    border-radius: 5px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 2.5rem;
+    /* border: 1px solid black; */
+}
+
+.login--container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-welcome--heading {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 1.6rem 0rem 0.4rem 0rem;
+    color: #222;
+    font-size: 2.2rem;
+    /* margin-bottom: 0.5rem; */
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    /* font-weight: 500; */
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.input-group label {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.input--text--login {
+    height: 3rem;
+    width: 18rem;
+    padding: 1rem;
+    margin-top: 0.35rem;
+    margin-bottom: 2rem;
+    border-radius: 3px;
+    border: 1.5px solid rgba(240, 235, 235, 0.85);
+    transition: ease-in-out 0.3s;
+    font-size: 1.2rem;
+}
+
+.input--text--login:focus {
+    border: 1.5px solid #F72B2A;
+    outline: none;
+}
+
+.login--button {
+    color: white;
+    background-color: #F72B2A;
+    border: none;
+    font-size: 1.3rem;
+    font-weight: 700;
+    width: 18rem;
+    height: 3rem;
+    border-radius: 5px;
+    /* transform: translateX(-24px); */
+    margin: 1rem 0 1.2rem 0;
+    transition: all 0.3s;
+    /* padding: 1rem; */
+}
+
+.login--button:hover {
+    background-color: #ef0f0f;
+    transform:   scale(1.02);
+}
+
+.signup--text {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-left: -2rem;
+    margin-bottom: 3rem;
+}
+
+.signup--text a {
+    color: #ef0f0f;
+    text-decoration: none;
+}
+
+.signup--text a:hover {
+    text-decoration: underline;
+}
+
+/**********************************
+************signup section*********
+***********************************/
+.signup--section {
+    margin: 0 auto;
+    max-width: 30rem;
+    background-color: rgb(255, 246, 233);
+    border-radius: 5px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1.5rem;
+    /* border: 1px solid black; */
+}
+
+.signup--container {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.signup-create--heading {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 1.6rem 0rem 0.8rem 0rem;
+    color: #222;
+    font-size: 2.2rem;
+    /* margin-bottom: 0.5rem; */
+}
+
+
+.input--text--signup {
+    height: 3rem;
+    width: 18rem;
+    padding: 1rem;
+    margin-top: 0.35rem;
+    margin-bottom: 1.5rem;
+    border-radius: 3px;
+    border: 1.5px solid rgba(240, 235, 235, 0.85);
+    transition: ease-in-out 0.3s;
+    font-size: 1.2rem;
+}
+
+.input--text--signup:focus {
+    border: 1.5px solid #F72B2A;
+    /* border: 1.5px solid #3d11ff; */
+    outline: none;
+}
+
+.signup--button {
+   color: white;
+    background-color: #F72B2A;
+    border: none;
+    font-size: 1.3rem;
+    font-weight: 700;
+    width: 18rem;
+    height: 3rem;
+    border-radius: 5px;
+    /* transform: translateX(-24px); */
+    margin: 2rem 0 1.2rem 0;
+    transition: all 0.3s;
+    /* padding: 1rem; */
+}
+
+.signup--button:hover {
+    background-color: #ef0f0f;
+    transform:   scale(1.02);
+}
+
+.login--text {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-left: -2rem;
+    margin-bottom: 3rem;
+}
+
+.login--text a {
+    color: #ef0f0f;
+    text-decoration: none;
+}
+
+.login--text a:hover {
+    text-decoration: underline;
+}
+
+.error{
+    color: white ;
+    font-weight: 500;
+    margin-bottom: 3rem;
+    margin-top: -2rem;
+    background-color: #db5f5f;
+    padding: 0.3rem;
+    max-width: 20rem;
+}
+
+
+/**********************************
+************Home section*********
+***********************************/
+
+.home--section-first{
+    background-color: #f9f4f4;
+    max-width: 80rem;
+    /* height: 30rem; */
+    margin: 0 auto;
+    margin-top: 3rem;
+    border-radius: 8px;
+    /* padding: 2rem; */
+}
+
+.hero--inner--container{
+    display: grid;
+    grid-template-columns: 4fr 2fr;
+    height: 100%;
+    gap: 2rem;
+    padding : 1rem 1rem 1rem 0;
+}
+
+.first--detail{
+    height: 100%;
+    width: 100%;
+    background-color: #f9f4f4;
+    border-radius: 10px;
+}
+.first--detail-text{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: start;
+    padding : 3rem 2rem;
+}
+
+.first--main-heading{
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111;
+}
+.first--sub-heading{
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+}
+
+.first--btn{
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    transition: all 0.3s;
+    background-color: #ef0f0f;
+    color: white;
+}
+
+
+.first--detail-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90%;
+    align-self: center;
+    /* background-image: url('../images/concert_1.jpg'); */
+    background-image: url('../images/concert_1.jpg');
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+}
+
+.first--detail-image img{
+    height: 100%;
+}

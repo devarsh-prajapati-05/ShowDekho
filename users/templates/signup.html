@@ -1,0 +1,50 @@
+{% include 'header.html'%} 
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{% static 'css/header.css' %}" />
+    <title>ShowDekho</title>
+    <link rel="shortcut icon" href="{% static 'images/logo.png' %}" type="image/x-icon">
+  </head>
+  <body>
+    <div class="signup--section">
+      <div class="signup--container">
+        <h2 class="signup-create--heading">Create Your Account</h2>
+        <p class="subtitle">Join ShowDekho and start booking your favorite events</p>
+        <form action="/users/signup/" method="post">
+          {% csrf_token %}
+        <div class="input-group">
+          <label for="email">Name</label>
+          <input type="text" name="name" class="input--text--signup" placeholder="Enter your name">  
+        </div>
+        <div class="input-group">
+          <label for="email">Email</label>
+          <input type="email" name="email" class="input--text--signup" placeholder="Enter your email">  
+        </div>
+
+        <div class="input-group">
+          <label for="Password">Password</label>
+          <input type="password" name="password" class="input--text--signup" placeholder="Enter your Password">  
+        </div>
+
+        <div class="input-group">
+          <label for="Password">Confirm Password</label>
+          <input type="password" name="cpassword" class="input--text--signup" placeholder="Enter your Password Again">  
+        </div>
+
+         <button type="submit" class="signup--button">Sign Up</button>
+        <p class="login--text">
+          already have an account? <a href="/users/login">Login</a>
+        </p>
+        {% if error is not None %}
+          <p class="signup--error error">{{error}}
+          </p>
+        {% endif %}
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
